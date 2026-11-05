@@ -85,6 +85,7 @@ For Sprint 1, our team used React, JavaScript, and CSS to build the main feature
 * Dashboard.jsx /.css: Creates and styles the main dashboard and navigation.
 * AddApplication.jsx/.css: Allow users to add job applications.
 * ApplicationStatus.jsx/.css: Allow users to update application statuses.
-* FilterApplicationFollowUp.jsx/.css: Allow users to filter applications and view follow-up dates.
+* FilterApplicationsFollowUp.jsx/.css: Allow users to filter applications and view follow-up dates.
 * main.jsx: Loads the React application.
+
 These files make up our Sprint 1 MVP. We plan to improve the features and connect everything more fully in future sprints.
