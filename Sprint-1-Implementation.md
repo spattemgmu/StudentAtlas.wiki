@@ -78,3 +78,13 @@ As more features are completed, we will continue testing the website and making 
 ### Summary
 
 Overall, we made progress during our first sprint by setting up the frontend and creating the main dashboard and Add Application form. There is still more work to do, but we now have a starting point that we can continue building on in the next sprint.
+
+### Implementation Summary
+For Sprint 1, our team used React, JavaScript, and CSS to build the main features of StudentAtlas.
+* App.jsx: Connects the components and manages application data.
+* Dashboard.jsx /.css: Creates and styles the main dashboard and navigation.
+* AddApplication.jsx/.css: Allow users to add job applications.
+* ApplicationStatus.jsx/.css: Allow users to update application statuses.
+* FilterApplicationFollowUp.jsx/.css: Allow users to filter applications and view follow-up dates.
+* main.jsx: Loads the React application.
+These files make up our Sprint 1 MVP. We plan to improve the features and connect everything more fully in future sprints.
