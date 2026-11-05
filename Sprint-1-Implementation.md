@@ -20,7 +20,9 @@ Some features, like saving job resources, managing documents, and accessing the 
 
 Overall, the revised diagram shows the progress we made during Sprint 1 and what we still plan to work on in upcoming sprints.
 
-###GitHub Sprint 1 Project Board
+### GitHub Sprint 1 Project Board
+
+The project board organizes and tracks the features implemented during Sprint 1. 
 
 https://github.com/users/mivelelia05/projects/1
 
