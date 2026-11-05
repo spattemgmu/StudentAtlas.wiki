@@ -5,6 +5,21 @@ Our main focus for this sprint was getting the frontend set up and creating the 
 ### Original Use Case Diagram
 <img width="554" height="407" alt="Screenshot 2026-11-04 at 8 52 28 PM" src="https://github.com/user-attachments/assets/6338e83c-1333-4e1c-854f-99858c3ea466" />
 
+### Revised Use Case Diagram Sprint 1
+
+<img width="978" height="653" alt="Screenshot 2026-11-05 at 12 08 42 AM" src="https://github.com/user-attachments/assets/a49de988-9d28-4296-adb7-10a919ecaaf2" />
+
+### Changes
+For Sprint 1, we updated our original use case diagram to reflect the features our team worked on during this sprint.
+
+Our original diagram included several features we wanted StudentAtlas to have. For the revised diagram, we focused more on the features we actually started implementing, including the main dashboard, adding applications, updating application statuses, filtering applications, and viewing follow-up dates.
+
+We also included smaller actions, such as entering application details, selecting a status, and applying filters, to show how users interact with these features.
+
+Some features, like saving job resources, managing documents, and accessing the Career Hub, are still planned for future development.
+
+Overall, the revised diagram shows the progress we made during Sprint 1 and what we still plan to work on in upcoming sprints.
+
 ### Frontend Setup
 
 We decided to use React and Vite for our frontend. This allows us to work on separate components and eventually connect everything together.
