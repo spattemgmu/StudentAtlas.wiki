@@ -20,6 +20,11 @@ Some features, like saving job resources, managing documents, and accessing the 
 
 Overall, the revised diagram shows the progress we made during Sprint 1 and what we still plan to work on in upcoming sprints.
 
+###GitHub Sprint 1 Project Board
+
+https://github.com/users/mivelelia05/projects/1
+
+
 ### Frontend Setup
 
 We decided to use React and Vite for our frontend. This allows us to work on separate components and eventually connect everything together.
