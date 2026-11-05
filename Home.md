@@ -1,22 +1,22 @@
-## **StudentAtlas**
+# **StudentAtlas**
 
-# Project Overview
+## Project Overview
 StudentAtlas is a web application designed to help college students organize and track their internship and job applications in one place.
 Students often apply to multiple opportunities through different websites, making it difficult to keep track of application statuses, important dates, and documents. StudentAtlas aims to make this process easier by providing a centralized platform.
 
-# Main Features 
+## Main Features 
 * Dashboard: Provides an overview of applications, deadlines, and available features.
 * Application Tracker: Allows students to add and manage job and internship applications.
 * Search Resources: Helps students find and save job opportunities.
 * Document Hub: Organizes resumes, cover letters, and other application documents.
 * Career Hub: Provides access to career-related resources and information.
 
-# Development
+## Development
 StudentAtlas is being developed as part of our CS 321 Software Engineering course at George Mason University.
 
 Our team is using React, JavaScript, HTML, and CSS to build the frontend. We are following an Agile development approach by dividing the project into sprints and working on individual components.
 
-# Current Progress
+## Current Progress
 During our first sprint, we began implementing the StudentAtlas frontend.
 Currently we have:
 * Set up the React frontend using Vite.
