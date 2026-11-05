@@ -2,6 +2,7 @@
 For our first sprint, our team started working on the StudentAtlas website and putting together some of the main features we planned during our earlier deliverables. We divided the work among our group members so everyone could focus on a different part of the website.
 
 Our main focus for this sprint was getting the frontend set up and creating the first working parts of StudentAtlas.
+<img width="554" height="407" alt="Screenshot 2026-11-04 at 8 52 28 PM" src="https://github.com/user-attachments/assets/6338e83c-1333-4e1c-854f-99858c3ea466" />
 
 ### Frontend Setup
 
