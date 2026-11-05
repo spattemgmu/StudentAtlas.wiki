@@ -42,7 +42,7 @@ We were able to open the dashboard and test the Add Application form by entering
 
 Both components displayed correctly, and the Add Application form successfully passed the information into React.
 
-## Challenges and Improvements
+### Challenges and Improvements
 
 One challenge was getting everyone set up with React and making sure we could access the same project files through GitHub.
 
