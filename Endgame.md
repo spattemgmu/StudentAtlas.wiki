@@ -1,0 +1,50 @@
+Deliverable 05 - Endgame Sprint
+1. Change log
+
+2. Technologies Used
+
+Throughout the development of StudentAtlas, we used several technologies and tools to help us build the website and work together as a team.
+
+* React: We used React to develop the frontend of StudentAtlas and create reusable components for the different pages and features.
+* Vite: We used Vite to run and test our frontend locally while developing the website.
+* Node.js: We used Node.js to run our backend and handle server-side functionality.
+* Express.js: We used Express to create API routes that allow the frontend to communicate with the backend.
+* SQLite: We used SQLite to store user accounts, profiles, and job application information.
+* GitHub: We used GitHub to manage our code, work on separate branches, review changes, and merge our individual contributions.
+* Draw.io: We used Draw.io to create design diagrams that helped us visualize and document how our system works.
+
+3. Contributions and Design Decisions 
+
+Mivel Elia:
+Implementation Contributions
+For this deliverable, I mainly worked on the user registration, login, logout, and profile features. I connected these features to the backend and database so students can create their own accounts and save their personal information.
+I also worked on separating user data so each student can only see their own profile and job applications. I tested this by creating different accounts and making sure that the information saved under one account did not appear under another.
+
+Design Decisions
+
+I wanted each student to have their own accoint because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
+
+Design Diagrams
+
+I created four diagrams to show how the features I implemented work and how the frontend, backend, and database communicate with each other.
+
+* Conceptual Class Diagram
+* Detailed Class Diagram
+* User Registration Sequence Diagram
+* User Login Sequence Diagram
+
+Design Diagrams: [diagrams](https://github.com/spattemgmu/StudentAtlas/pull/31)
+Source Code: https://github.com/spattemgmu/StudentAtlas/pull/28
+Peer Review: Pending approval.
+
+4. Software Reuse
+
+5. GTA Agreement Meeting - November 20
+
+6. Takeways from UX Design, Software Design and Implementation
+
+UX Design
+
+Software Design and Implementation
+
+7. Future of StudentAtlas
