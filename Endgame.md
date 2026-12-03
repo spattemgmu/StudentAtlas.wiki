@@ -78,6 +78,10 @@ Peer Review: Pending approval.
 * Application Tracker (FilterApplicationsFollowUp.jsx): Rather than creating an entirely new component for application deletion, we extended the existing application tracker component to include a Delete Application button.
 * Database Connection (db.js): We reused our existing database connection throughout the backend, allowing different features to access and modify information through a centralized database connection.
 
+**Benefits of Software Reuse**
+
+Software reuse was beneficial to our project because it reduced development effort and allowed team members to focus on implementing new features rather than recreating existing functionality. It also improved maintainability by centralizing commonly used operations.
+
 ## 5. GTA Agreement Meeting - November 20
 
 ## 6. Takeways from UX Design, Software Design and Implementation
