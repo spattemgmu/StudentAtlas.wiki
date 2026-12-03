@@ -54,15 +54,15 @@ I worked on the Career Hub, where students can save career recommendations and v
 
 ### Design Decisions
 
-Mivel Elia: I wanted each student to have their own account because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
+**Mivel Elia:** I wanted each student to have their own account because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
 
-Sabrina Habib: The main design feature I wanted the Delete button to have was to implement a confirmation message to prevent accidental deletions. This way, the feature followed the UX principle of error prevention while also giving freedom and control to the user. I also ensured that users could only delete applications associated with their own accounts by making sure the backend validates both the application ID and the logged-in user's ID before removing the record from the database.
+**Sabrina Habib:** The main design feature I wanted the Delete button to have was to implement a confirmation message to prevent accidental deletions. This way, the feature followed the UX principle of error prevention while also giving freedom and control to the user. I also ensured that users could only delete applications associated with their own accounts by making sure the backend validates both the application ID and the logged-in user's ID before removing the record from the database.
 
-Nandita Sugasi: For the Document Hub, I wanted users to be able to manage their documents in one place while keeping each user's files private. I designed it so documents are linked to the logged in user's account, and users can upload, download, and delete only their own files. I also kept the feature consistent with the existing StudentAtlas layout and backend structure.
+**Nandita Sugasi:** For the Document Hub, I wanted users to be able to manage their documents in one place while keeping each user's files private. I designed it so documents are linked to the logged in user's account, and users can upload, download, and delete only their own files. I also kept the feature consistent with the existing StudentAtlas layout and backend structure.
 
-Shashank Pattem: I wanted students to be able to smoothly navigate from discovering future career paths to applying actively without losing track of important information. To accomplish this, I dynamically created searches that would connect to student roles, locations, and work arrangements. I also tested the design to ensure that area of access or porting would not be an issue with the application.
+**Shashank Pattem:** I wanted students to be able to smoothly navigate from discovering future career paths to applying actively without losing track of important information. To accomplish this, I dynamically created searches that would connect to student roles, locations, and work arrangements. I also tested the design to ensure that area of access or porting would not be an issue with the application.
 
-Muhammad S. Iqbal: I wanted the AI Search Resources page to be easy to use and give students recommendations related to what they are actually searching for. I made sure the AI focuses on the career entered by the student while also considering their skills, degree, and interests.
+**Muhammad S. Iqbal:** I wanted the AI Search Resources page to be easy to use and give students recommendations related to what they are actually searching for. I made sure the AI focuses on the career entered by the student while also considering their skills, degree, and interests.
 
 I also decided that career recommendations should not automatically be saved. Instead, students can choose which careers they want to save in Career Hub. This keeps the search page organized and allows students to start a new search without seeing their previous results.
 
@@ -87,21 +87,21 @@ Source Code: https://github.com/spattemgmu/StudentAtlas/pull/28
 Peer Review: All four diagrams were reviewed and approved by Sabrina. The diagrams have been successfully merged into the main branch. 
 
 
-Nandita Sugasi: My four diagrams focused on the Document Hub and how users interact with their documents while keeping each user's data separate.
+**Nandita Sugasi:** My four diagrams focused on the Document Hub and how users interact with their documents while keeping each user's data separate.
 
 - Document Hub Use Case Diagram
 - User and Documents Class Diagram
 - Document Upload Sequence Diagram
 - Document Delete Flowchart
 
-Shashank Pattem: My four diagrams focused on Career Matching with the AI integration and search resource features across the Express backend layers and the SQLite database.
+**Shashank Pattem:** My four diagrams focused on Career Matching with the AI integration and search resource features across the Express backend layers and the SQLite database.
 
 - Search Resources Career Diagram
 - Search Resource Detailed Diagram
 - Student Career Sequence Diagram
 - Match Flow Sequence Diagram
 
-Muhammad S. Iqbal: I created four diagrams to show how the features I implemented work and how the frontend, backend, Gemini AI, and database communicate with each other.
+**Muhammad S. Iqbal:** I created four diagrams to show how the features I implemented work and how the frontend, backend, Gemini AI, and database communicate with each other.
 
 - Use Case Diagram
 - Activity Diagram
