@@ -94,7 +94,7 @@ LINK: https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_2_Sabri
 - Document Upload Sequence Diagram
 - Document Delete Flowchart
 
-https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_3_nandita6
+LINK: https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_3_nandita6
 
 **Shashank Pattem:** My four diagrams focused on Career Matching with the AI integration and search resource features across the Express backend layers and the SQLite database.
 
@@ -103,7 +103,7 @@ https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_3_nandita6
 - Student Career Sequence Diagram
 - Match Flow Sequence Diagram
 
-https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_5_spattemgmu
+LINK: https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_5_spattemgmu
 
 **Muhammad S. Iqbal:** I created four diagrams to show how the features I implemented work and how the frontend, backend, Gemini AI, and database communicate with each other.
 
@@ -112,8 +112,7 @@ https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_5_spattemgmu
 - Sequence Diagram
 - Component Diagram
 
-https://github.com/spattemgmu/StudentAtlas/pull/31
-
+LINK: https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part%201_%20miqbal28
 ## 4. Software Reuse
 
 **External Software Reuse**
