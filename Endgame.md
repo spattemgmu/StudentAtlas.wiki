@@ -46,16 +46,25 @@ For this deliverable, I worked on the Separate User Data and Document Hub featur
 Implementation Contributions:
 In this sprint, I worked on connecting backend API endpoints and service porting. In the backend, I structured and wired the Express persistence and connected filter and creation components to these endpoints to prevent duplicates and manage information spread much more efficiently. I also created service tests for the backend to verify integration and endpoint responses between different layers, to ensure that the individual port had no effect on the outcome of the application. This allowed the application to be launched from a variety of locations regardless of the host.
 
+**Muhammad S. Iqbal |**
+Implementation Contributions:
+For this deliverable, I mainly worked on the AI Search Resources and Career Hub features. I connected Gemini AI to our website so students can search for careers based on their interests, location, and personal information. I also added a feature where students can ask their own career-related questions and receive AI-generated answers.
+
+I worked on the Career Hub, where students can save career recommendations and view them later. I also added options for students to search for jobs through LinkedIn, Indeed, Handshake, and Google Jobs. I connected these features to the backend and SQLite database so saved careers are connected to each user’s account.
 
 ### Design Decisions
 
-Mivel Elia: I wanted each student to have their own accoint because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
+Mivel Elia: I wanted each student to have their own account because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
 
 Sabrina Habib: The main design feature I wanted the Delete button to have was to implement a confirmation message to prevent accidental deletions. This way, the feature followed the UX principle of error prevention while also giving freedom and control to the user. I also ensured that users could only delete applications associated with their own accounts by making sure the backend validates both the application ID and the logged-in user's ID before removing the record from the database.
 
 Nandita Sugasi: For the Document Hub, I wanted users to be able to manage their documents in one place while keeping each user's files private. I designed it so documents are linked to the logged in user's account, and users can upload, download, and delete only their own files. I also kept the feature consistent with the existing StudentAtlas layout and backend structure.
 
 Shashank Pattem: I wanted students to be able to smoothly navigate from discovering future career paths to applying actively without losing track of important information. To accomplish this, I dynamically created searches that would connect to student roles, locations, and work arrangements. I also tested the design to ensure that area of access or porting would not be an issue with the application.
+
+Muhammad S. Iqbal: I wanted the AI Search Resources page to be easy to use and give students recommendations related to what they are actually searching for. I made sure the AI focuses on the career entered by the student while also considering their skills, degree, and interests.
+
+I also decided that career recommendations should not automatically be saved. Instead, students can choose which careers they want to save in Career Hub. This keeps the search page organized and allows students to start a new search without seeing their previous results.
 
 ### Design Diagrams
 
@@ -91,6 +100,13 @@ Shashank Pattem: My four diagrams focused on Career Matching with the AI integra
 - Search Resource Detailed Diagram
 - Student Career Sequence Diagram
 - Match Flow Sequence Diagram
+
+Muhammad S. Iqbal: I created four diagrams to show how the features I implemented work and how the frontend, backend, Gemini AI, and database communicate with each other.
+
+- Use Case Diagram
+- Activity Diagram
+- Sequence Diagram
+- Component Diagram
 
 https://github.com/spattemgmu/StudentAtlas/pull/31
 
