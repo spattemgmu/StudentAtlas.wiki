@@ -78,9 +78,9 @@ Peer Review: Pending approval.
 * FilterApplicationsFollowUp.jsx: Extended the existing application tracker to support deletion.
 * db.js: Shared database connection.
 
-5. GTA Agreement Meeting - November 20
+## 5. GTA Agreement Meeting - November 20
 
-6. Takeways from UX Design, Software Design and Implementation
+## 6. Takeways from UX Design, Software Design and Implementation
 
 UX Design
 
