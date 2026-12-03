@@ -72,11 +72,11 @@ Peer Review: Pending approval.
 * [SQLite](https://www.sqlite.org/): Database management.
 
 **Internal Software Reuse**
-* requireLogin.js: Authentication middleware.
-* applicationService.js: Existing business logic and validation functions.
-* applicationRepository.js: Existing database operations.
-* FilterApplicationsFollowUp.jsx: Extended the existing application tracker to support deletion.
-* db.js: Shared database connection.
+* Authentication Middleware (requireLogin.js): We reused the existing authentication middleware to protect API endpoints and ensure that users are logged in before accessing or modifying personal information. This avoided implementing separate authentication logic for every feature.
+* Application Service (applicationService.js): The Delete Application feature reused the existing removeApplication() function to validate application IDs and verify application ownership before deletion.
+* Application Repository (applicationRepository.js): We reused existing repository functions, including getApplicationById() and deleteApplication(), to retrieve and remove application records from the database.
+* Application Tracker (FilterApplicationsFollowUp.jsx): Rather than creating an entirely new component for application deletion, we extended the existing application tracker component to include a Delete Application button.
+* Database Connection (db.js): We reused our existing database connection throughout the backend, allowing different features to access and modify information through a centralized database connection.
 
 ## 5. GTA Agreement Meeting - November 20
 
