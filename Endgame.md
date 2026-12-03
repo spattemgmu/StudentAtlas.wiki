@@ -75,7 +75,7 @@ I also decided that career recommendations should not automatically be saved. In
 * User Registration Sequence Diagram
 * User Login Sequence Diagram
 
-https://github.com/spattemgmu/StudentAtlas/pull/31/changes#diff-b0e0fc68d4dcf644feb8d3ef3eb412f8d5527f8eb79aa8b290baa1446456d5dc
+LINK: https://github.com/spattemgmu/StudentAtlas/pull/31/changes#diff-b0e0fc68d4dcf644feb8d3ef3eb412f8d5527f8eb79aa8b290baa1446456d5dc
 
 **Sabrina Habib:** My four diagrams focused on how the Delete Application feature works and how its functional requirements are represented throughout our software architecture and implementation.
 
@@ -83,6 +83,8 @@ https://github.com/spattemgmu/StudentAtlas/pull/31/changes#diff-b0e0fc68d4dcf644
 - Delete Application Activity Diagram
 - Delete Application Sequence Diagram
 - Delete Application Layered Architecture Diagram
+
+LINK: https://github.com/spattemgmu/StudentAtlas/tree/main/Diagrams/Part_2_Sabrina
 
 
 **Nandita Sugasi:** My four diagrams focused on the Document Hub and how users interact with their documents while keeping each user's data separate.
