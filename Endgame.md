@@ -53,7 +53,7 @@ Sabrina Habib: The main design feature I wanted the Delete button to have was to
 * User Registration Sequence Diagram
 * User Login Sequence Diagram
 
-**Sabrina Habib: **My four diagrams focused on how the Delete Application feature works and how its functional requirements are represented throughout our software architecture and implementation.
+**Sabrina Habib:** My four diagrams focused on how the Delete Application feature works and how its functional requirements are represented throughout our software architecture and implementation.
 
 - Delete Application Use Case Diagram
 - Delete Application Activity Diagram
