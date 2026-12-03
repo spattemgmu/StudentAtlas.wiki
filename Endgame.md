@@ -42,6 +42,8 @@ My main contribution for this deliverable was creating and implement the Delete 
 Implementation Contributions:
 For this deliverable, I worked on the Separate User Data and Document Hub features. For Separate User Data, I helped make sure each student could only access their own applications, profile, and documents. I also tested it with multiple accounts to confirm the data stayed separate. I also implemented the Document Hub feature, which allows users to upload, view, download, and delete their own documents. For this feature, I worked on both frontend and backend development, including App.jsx, documentRoutes.js, documentRepository.js, and the database schema. I also tested the feature to make sure document actions worked correctly and remained connected to the logged in user.
 
+
+
 ### Design Decisions
 
 Mivel Elia: I wanted each student to have their own accoint because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
