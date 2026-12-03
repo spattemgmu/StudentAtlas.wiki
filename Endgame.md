@@ -32,12 +32,19 @@ Sabrina Habib: The main design feature I wanted the Delete button to have was to
 
 Design Diagrams
 
-I created four diagrams to show how the features I implemented work and how the frontend, backend, and database communicate with each other.
+Mivel Elia: I created four diagrams to show how the features I implemented work and how the frontend, backend, and database communicate with each other.
 
 * Conceptual Class Diagram
 * Detailed Class Diagram
 * User Registration Sequence Diagram
 * User Login Sequence Diagram
+
+Sabrina Habib: My four diagrams focused on how the Delete Application feature works and how its functional requirements are represented throughout our software architecture and implementation.
+
+- Delete Application Use Case Diagram
+- Delete Application Activity Diagram
+- Delete Application Sequence Diagram
+- Delete Application Layered Architecture Diagram
 
 Design Diagrams: [diagrams](https://github.com/spattemgmu/StudentAtlas/pull/31)
 Source Code: https://github.com/spattemgmu/StudentAtlas/pull/28
