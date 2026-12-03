@@ -25,7 +25,7 @@ Throughout the development of StudentAtlas, we used several technologies and too
 * Express.js: We used Express to create API routes that allow the frontend to communicate with the backend.
 * SQLite: We used SQLite to store user accounts, profiles, and job application information.
 * GitHub: We used GitHub to manage our code, work on separate branches, review changes, and merge our individual contributions.
-* Draw.io: We used Draw.io to create design diagrams that helped us visualize and document how our system works.
+* Lucid: We used Lucid to create design diagrams that helped us visualize and document how our system works.
 
 ## 3. Contributions and Design Decisions
 
