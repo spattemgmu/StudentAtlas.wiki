@@ -38,11 +38,18 @@ I also worked on separating user data so each student can only see their own pro
 Implementation Contributions:
 My main contribution for this deliverable was creating and implement the Delete Application feature. This would allow students to remove job applications that they no longer needed/wanted. For this feature, I worked both on frontned and backend development to ensure that the deletion is reflected in the user interface and permanently stored in the databse. I modified FilterApplicationsFollowUp.jsx and its corresponding CSS, App.jsx, applicationRoutes.js, applicationController.js, and created 5 backend integration tests to verify successful deletion, authentication requirements, invalid application ID's, and nonexistent applications. 
 
+**Nandita Sugasi |**
+Implementation Contributions:
+For this deliverable, I worked on the Separate User Data and Document Hub features. For Separate User Data, I helped make sure each student could only access their own applications, profile, and documents. I also tested it with multiple accounts to confirm the data stayed separate. I also implemented the Document Hub feature, which allows users to upload, view, download, and delete their own documents. For this feature, I worked on both frontend and backend development, including App.jsx, documentRoutes.js, documentRepository.js, and the database schema. I also tested the feature to make sure document actions worked correctly and remained connected to the logged in user.
+
 ### Design Decisions
 
 Mivel Elia: I wanted each student to have their own accoint because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
 
 Sabrina Habib: The main design feature I wanted the Delete button to have was to implement a confirmation message to prevent accidental deletions. This way, the feature followed the UX principle of error prevention while also giving freedom and control to the user. I also ensured that users could only delete applications associated with their own accounts by making sure the backend validates both the application ID and the logged-in user's ID before removing the record from the database.
+
+Nandita Sugasi: For the Document Hub, I wanted users to be able to manage their documents in one place while keeping each user's files private. I designed it so documents are linked to the logged in user's account, and users can upload, download, and delete only their own files. I also kept the feature consistent with the existing StudentAtlas layout and backend structure.
+
 
 ### Design Diagrams
 
@@ -63,6 +70,15 @@ Sabrina Habib: The main design feature I wanted the Delete button to have was to
 **Design Diagrams: **[diagrams](https://github.com/spattemgmu/StudentAtlas/pull/31)
 Source Code: https://github.com/spattemgmu/StudentAtlas/pull/28
 Peer Review: All four diagrams were reviewed and approved by Sabrina. The diagrams have been successfully merged into the main branch. 
+
+
+Nandita Sugasi: My four diagrams focused on the Document Hub and how users interact with their documents while keeping each user's data separate.
+
+- Document Hub Use Case Diagram
+- User and Documents Class Diagram
+- Document Upload Sequence Diagram
+- Document Delete Flowchart
+
 
 https://github.com/spattemgmu/StudentAtlas/pull/31
 
@@ -85,6 +101,13 @@ https://github.com/spattemgmu/StudentAtlas/pull/31
 Software reuse was beneficial to our project because it reduced development effort and allowed team members to focus on implementing new features rather than recreating existing functionality. It also improved maintainability by centralizing commonly used operations.
 
 ## 5. GTA Agreement Meeting - November 20
+
+During our November 20 meeting with the GTA, our team discussed the remaining work needed for the Endgame Sprint. We were given the option to either add an AI based feature or implement another feature that would improve StudentAtlas.
+
+After discussing the options as a team, we decided to implement an additional feature instead of adding AI functionality. We felt this would allow us to focus on completing and improving the main features of StudentAtlas while keeping the application consistent with our original goal.
+
+We also agreed to make sure the final features were properly connected to the database, followed our design documentation, and were fully functional for the final presentation. The team then divided the remaining work and continued implementing, testing, and documenting the final features before our final presentation.
+
 
 ## 6. Takeways from UX Design, Software Design and Implementation
 
