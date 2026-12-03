@@ -1,5 +1,5 @@
 # ### ## # **Deliverable 05 - Endgame Sprint**
-**1.##  Change log**
+**## 1. Change log**
 
 During our MVP development and usability evaluation, we identified several changes to improve StudentAtlas's functionality and user experience.
 
