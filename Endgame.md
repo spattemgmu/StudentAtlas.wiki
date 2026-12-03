@@ -124,7 +124,20 @@ We also agreed to make sure the final features were properly connected to the da
 ## 6. Takeways from UX Design, Software Design and Implementation
 
 UX Design
+- Centralized Tracking & Error Prevention: Reorganized the application site multiple times to provide the user with dedicated navigation pages, such as Applications, Documents, and Career Hub, to reduce clutter and improve usability. Color-coded badges, automatic follow-up reminders, duplication checks, and confirmation alerts also help reduce user error.
+- Unified Career Management: Both the Career Hub and Document Hub workflows were simplified by allowing students to upload and store any documents, which can be used with AI Career Matching and external job-site links without leaving the actual application.
+- Personalized Accounts: Session-based authentication and user interface reflections tailored the overall platform design to each student while also keeping individual data private.
 
 Software Design and Implementation
+- Multi-User Isolation: In order to ensure that students cannot access other records, logins were highly enforced through middleware on protected routes and brought into each SQLite query on delete rules.
+- Layered Architecture: Separating the backend into layers such as Controllers, Services, Routes, and Repositories keeps business validation separate from the direct SQL queries, making the code easier to track and identify issues, port across various environments, and verify with testing.
 
-7. Future of StudentAtlas
+## 7. Future of StudentAtlas
+
+If StudentAtlas were to continue, the next steps would be to focus on deeper automation, tighter cross-feature integration between various components, and cloud deployment.
+
+- Automated Notifications & Sync: Expanding the application tracker and follow-ups would entail reminders along with .ics calendar exports or Google Calendar integration.
+- Direct Document/Application Linking & AI Resume Assistance: Enhancing the Document Hub so students can tag and separate documents by section and attach specific document versions depending on the listing. AI can also be used to tailor resumes to specific positions and gain insights on changes needed.
+- Application Tracking from Career Hub: Connecting the Career Hub to the Application Tracker directly allows students to convert any external bookmarked careers into a tracked career with intuitive steps.
+- Cloud Deployment & Device Access: Migrating from a local development hosting to a larger cloud production environment with a large-scale managed database storage and mobile refinements would greatly increase student accessibility from any devices.
+
