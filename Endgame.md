@@ -20,6 +20,10 @@ Implementation Contributions
 For this deliverable, I mainly worked on the user registration, login, logout, and profile features. I connected these features to the backend and database so students can create their own accounts and save their personal information.
 I also worked on separating user data so each student can only see their own profile and job applications. I tested this by creating different accounts and making sure that the information saved under one account did not appear under another.
 
+Sabrina Habib
+Implementation Contributions
+My main contribution for this deliverable was creating and implement the Delete Application feature. This would allow students to remove job applications that they no longer needed/wanted. For this feature, I worked both on frontned and backend development to ensure that the deletion is reflected in the user interface and permanently stored in the databse. I modified FilterApplicationsFollowUp.jsx and its corresponding CSS, App.jsx, applicationRoutes.js, applicationController.js, and created 5 backend integration tests to verify successful deletion, authentication requirements, invalid application ID's, and nonexistent applications. 
+
 Design Decisions
 
 I wanted each student to have their own accoint because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
