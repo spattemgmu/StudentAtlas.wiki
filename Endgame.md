@@ -1,7 +1,21 @@
-Deliverable 05 - Endgame Sprint
-1. Change log
+# ### ## # **Deliverable 05 - Endgame Sprint**
+**1.##  Change log**
 
-2. Technologies Used
+During our MVP development and usability evaluation, we identified several changes to improve StudentAtlas's functionality and user experience.
+
+**User Interface Changes**
+- Reorganized the single-page website into separate pages and navigation tabs.
+- Established a green and pink color scheme.
+- Introduced color-coded application statuses and error messages.
+- Improved component positioning and organization.
+
+**Functionality Changes**
+- Replaced hardcoded information with database-driven functionality.
+- Identified the need for duplicate handling and one-week follow-up reminders.
+- Integrated AI assistance into the search feature.
+- Implemented user accounts, personal profiles, and application deletion.
+
+**## 2. Technologies Used**
 
 Throughout the development of StudentAtlas, we used several technologies and tools to help us build the website and work together as a team.
 
@@ -13,44 +27,44 @@ Throughout the development of StudentAtlas, we used several technologies and too
 * GitHub: We used GitHub to manage our code, work on separate branches, review changes, and merge our individual contributions.
 * Draw.io: We used Draw.io to create design diagrams that helped us visualize and document how our system works.
 
-3. Contributions and Design Decisions 
+## **3. Contributions and Design Decisions **
 
-Mivel Elia |
+**Mivel Elia |**
 Implementation Contributions:
 For this deliverable, I mainly worked on the user registration, login, logout, and profile features. I connected these features to the backend and database so students can create their own accounts and save their personal information.
 I also worked on separating user data so each student can only see their own profile and job applications. I tested this by creating different accounts and making sure that the information saved under one account did not appear under another.
 
-Sabrina Habib |
+**Sabrina Habib |**
 Implementation Contributions:
 My main contribution for this deliverable was creating and implement the Delete Application feature. This would allow students to remove job applications that they no longer needed/wanted. For this feature, I worked both on frontned and backend development to ensure that the deletion is reflected in the user interface and permanently stored in the databse. I modified FilterApplicationsFollowUp.jsx and its corresponding CSS, App.jsx, applicationRoutes.js, applicationController.js, and created 5 backend integration tests to verify successful deletion, authentication requirements, invalid application ID's, and nonexistent applications. 
 
-Design Decisions
+### **Design Decisions**
 
 Mivel Elia: I wanted each student to have their own accoint because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
 
 Sabrina Habib: The main design feature I wanted the Delete button to have was to implement a confirmation message to prevent accidental deletions. This way, the feature followed the UX principle of error prevention while also giving freedom and control to the user. I also ensured that users could only delete applications associated with their own accounts by making sure the backend validates both the application ID and the logged-in user's ID before removing the record from the database.
 
-Design Diagrams
+### **Design Diagrams**
 
-Mivel Elia: I created four diagrams to show how the features I implemented work and how the frontend, backend, and database communicate with each other.
+**Mivel Elia:** I created four diagrams to show how the features I implemented work and how the frontend, backend, and database communicate with each other.
 
 * Conceptual Class Diagram
 * Detailed Class Diagram
 * User Registration Sequence Diagram
 * User Login Sequence Diagram
 
-Sabrina Habib: My four diagrams focused on how the Delete Application feature works and how its functional requirements are represented throughout our software architecture and implementation.
+**Sabrina Habib: **My four diagrams focused on how the Delete Application feature works and how its functional requirements are represented throughout our software architecture and implementation.
 
 - Delete Application Use Case Diagram
 - Delete Application Activity Diagram
 - Delete Application Sequence Diagram
 - Delete Application Layered Architecture Diagram
 
-Design Diagrams: [diagrams](https://github.com/spattemgmu/StudentAtlas/pull/31)
+**Design Diagrams: **[diagrams](https://github.com/spattemgmu/StudentAtlas/pull/31)
 Source Code: https://github.com/spattemgmu/StudentAtlas/pull/28
 Peer Review: Pending approval.
 
-4. Software Reuse
+## **4. Software Reuse**
 
 5. GTA Agreement Meeting - November 20
 
