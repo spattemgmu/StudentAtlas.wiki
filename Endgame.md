@@ -66,6 +66,18 @@ Peer Review: Pending approval.
 
 ## 4. Software Reuse
 
+**External Software Reuse**
+* [React](https://react.dev/): Reusable components and state management.
+* [Express.js](https://expressjs.com/): API routing and middleware.
+* [SQLite](https://www.sqlite.org/): Database management.
+
+**Internal Software Reuse**
+* requireLogin.js: Authentication middleware.
+* applicationService.js: Existing business logic and validation functions.
+* applicationRepository.js: Existing database operations.
+* FilterApplicationsFollowUp.jsx: Extended the existing application tracker to support deletion.
+* db.js: Shared database connection.
+
 5. GTA Agreement Meeting - November 20
 
 6. Takeways from UX Design, Software Design and Implementation
