@@ -27,7 +27,7 @@ Throughout the development of StudentAtlas, we used several technologies and too
 * GitHub: We used GitHub to manage our code, work on separate branches, review changes, and merge our individual contributions.
 * Draw.io: We used Draw.io to create design diagrams that helped us visualize and document how our system works.
 
-##3. Contributions and Design Decisions
+## 3. Contributions and Design Decisions
 
 **Mivel Elia |**
 Implementation Contributions:
@@ -38,13 +38,13 @@ I also worked on separating user data so each student can only see their own pro
 Implementation Contributions:
 My main contribution for this deliverable was creating and implement the Delete Application feature. This would allow students to remove job applications that they no longer needed/wanted. For this feature, I worked both on frontned and backend development to ensure that the deletion is reflected in the user interface and permanently stored in the databse. I modified FilterApplicationsFollowUp.jsx and its corresponding CSS, App.jsx, applicationRoutes.js, applicationController.js, and created 5 backend integration tests to verify successful deletion, authentication requirements, invalid application ID's, and nonexistent applications. 
 
-###Design Decisions
+### Design Decisions
 
 Mivel Elia: I wanted each student to have their own accoint because StudentAtlas is meant to help students keep track of their personal job applications. I used session-based authentication to keep track of which student is logged in. I also made sure that their information is saved in the database so they can access it again when they log back in.
 
 Sabrina Habib: The main design feature I wanted the Delete button to have was to implement a confirmation message to prevent accidental deletions. This way, the feature followed the UX principle of error prevention while also giving freedom and control to the user. I also ensured that users could only delete applications associated with their own accounts by making sure the backend validates both the application ID and the logged-in user's ID before removing the record from the database.
 
-###Design Diagrams
+### Design Diagrams
 
 **Mivel Elia:** I created four diagrams to show how the features I implemented work and how the frontend, backend, and database communicate with each other.
 
@@ -64,7 +64,7 @@ Sabrina Habib: The main design feature I wanted the Delete button to have was to
 Source Code: https://github.com/spattemgmu/StudentAtlas/pull/28
 Peer Review: Pending approval.
 
-##4. Software Reuse
+## 4. Software Reuse
 
 5. GTA Agreement Meeting - November 20
 
