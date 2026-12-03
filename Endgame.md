@@ -62,7 +62,9 @@ Sabrina Habib: The main design feature I wanted the Delete button to have was to
 
 **Design Diagrams: **[diagrams](https://github.com/spattemgmu/StudentAtlas/pull/31)
 Source Code: https://github.com/spattemgmu/StudentAtlas/pull/28
-Peer Review: Pending approval.
+Peer Review: All four diagrams were reviewed and approved by Sabrina. The diagrams have been successfully merged into the main branch. 
+
+https://github.com/spattemgmu/StudentAtlas/pull/31
 
 ## 4. Software Reuse
 
