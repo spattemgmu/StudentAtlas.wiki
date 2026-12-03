@@ -42,6 +42,9 @@ My main contribution for this deliverable was creating and implement the Delete 
 Implementation Contributions:
 For this deliverable, I worked on the Separate User Data and Document Hub features. For Separate User Data, I helped make sure each student could only access their own applications, profile, and documents. I also tested it with multiple accounts to confirm the data stayed separate. I also implemented the Document Hub feature, which allows users to upload, view, download, and delete their own documents. For this feature, I worked on both frontend and backend development, including App.jsx, documentRoutes.js, documentRepository.js, and the database schema. I also tested the feature to make sure document actions worked correctly and remained connected to the logged in user.
 
+**Shashank Pattem |**
+Implementation Contributions:
+In this sprint, I worked on connecting backend API endpoints and service porting. In the backend, I structured and wired the Express persistence and connected filter and creation components to these endpoints to prevent duplicates and manage information spread much more efficiently. I also created service tests for the backend to verify integration and endpoint responses between different layers, to ensure that the individual port had no effect on the outcome of the application. This allowed the application to be launched from a variety of locations regardless of the host.
 
 
 ### Design Decisions
@@ -52,6 +55,7 @@ Sabrina Habib: The main design feature I wanted the Delete button to have was to
 
 Nandita Sugasi: For the Document Hub, I wanted users to be able to manage their documents in one place while keeping each user's files private. I designed it so documents are linked to the logged in user's account, and users can upload, download, and delete only their own files. I also kept the feature consistent with the existing StudentAtlas layout and backend structure.
 
+Shashank Pattem: I wanted students to be able to smoothly navigate from discovering future career paths to applying actively without losing track of important information. To accomplish this, I dynamically created searches that would connect to student roles, locations, and work arrangements. I also tested the design to ensure that area of access or porting would not be an issue with the application.
 
 ### Design Diagrams
 
@@ -81,6 +85,12 @@ Nandita Sugasi: My four diagrams focused on the Document Hub and how users inter
 - Document Upload Sequence Diagram
 - Document Delete Flowchart
 
+Shashank Pattem: My four diagrams focused on Career Matching with the AI integration and search resource features across the Express backend layers and the SQLite database.
+
+- Search Resources Career Diagram
+- Search Resource Detailed Diagram
+- Student Career Sequence Diagram
+- Match Flow Sequence Diagram
 
 https://github.com/spattemgmu/StudentAtlas/pull/31
 
